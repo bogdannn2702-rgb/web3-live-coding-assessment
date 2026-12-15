@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #e9edf5;
+  background: #0c1020;
+}
+
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 16px;
+  background: #8b7cff;
+  color: #100e24;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:disabled { opacity: .55; cursor: wait; }
+.shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(circle at 50% 0%, #24264c, #0c1020 60%);
+}
+.panel {
+  width: min(100%, 480px);
+  padding: 32px;
+  border: 1px solid #303653;
+  border-radius: 20px;
+  background: #151a2e;
+  box-shadow: 0 24px 80px #0006;
+}
+.eyebrow { color: #a99fff; font-size: 11px; font-weight: 800; letter-spacing: .16em; }
+h1 { margin: 8px 0; font-size: 32px; }
+.intro { color: #aeb6cc; line-height: 1.5; margin-bottom: 28px; }
+.wallet, .network {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #202741;
+}
+.wallet { justify-content: flex-start; }
+.wallet small, .network small { display: block; margin-top: 4px; color: #aeb6cc; }
+.dot { width: 9px; height: 9px; border-radius: 50%; background: #55d6a0; }
+.network.warning { border: 1px solid #a97936; background: #302719; }
+.network.success { border: 1px solid #286e59; }
+.secondary { padding: 9px 11px; background: #f0c477; white-space: nowrap; }
+.status { min-height: 20px; margin: 18px 0 0; color: #aeb6cc; font-size: 13px; }
